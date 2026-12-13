@@ -1,0 +1,146 @@
+{
+  "1": {
+    "code": "BTC_IRT",
+    "quote_ccy": "IRT"
+  },
+  "2": {
+    "code": "ETH_IRT",
+    "quote_ccy": "IRT"
+  },
+  "3": {
+    "code": "USDT_IRT",
+    "quote_ccy": "IRT"
+  },
+  "4": {
+    "code": "XRP_IRT",
+    "quote_ccy": "IRT"
+  },
+  "5": {
+    "code": "DOGE_IRT",
+    "quote_ccy": "IRT"
+  },
+  "6": {
+    "code": "ADA_IRT",
+    "quote_ccy": "IRT"
+  },
+  "7": {
+    "code": "SOL_IRT",
+    "quote_ccy": "IRT"
+  },
+  "8": {
+    "code": "TRX_IRT",
+    "quote_ccy": "IRT"
+  },
+  "9": {
+    "code": "LTC_IRT",
+    "quote_ccy": "IRT"
+  },
+  "10": {
+    "code": "BCH_IRT",
+    "quote_ccy": "IRT"
+  },
+  "11": {
+    "code": "DOT_IRT",
+    "quote_ccy": "IRT"
+  },
+  "12": {
+    "code": "LINK_IRT",
+    "quote_ccy": "IRT"
+  },
+  "13": {
+    "code": "AVAX_IRT",
+    "quote_ccy": "IRT"
+  },
+  "14": {
+    "code": "MATIC_IRT",
+    "quote_ccy": "IRT"
+  },
+  "15": {
+    "code": "SHIB_IRT",
+    "quote_ccy": "IRT"
+  },
+  "16": {
+    "code": "ATOM_IRT",
+    "quote_ccy": "IRT"
+  },
+  "17": {
+    "code": "FIL_IRT",
+    "quote_ccy": "IRT"
+  },
+  "18": {
+    "code": "NEAR_IRT",
+    "quote_ccy": "IRT"
+  },
+  "19": {
+    "code": "UNI_IRT",
+    "quote_ccy": "IRT"
+  },
+  "20": {
+    "code": "ETC_IRT",
+    "quote_ccy": "IRT"
+  },
+  "21": {
+    "code": "BTC_USDT",
+    "quote_ccy": "USDT"
+  },
+  "22": {
+    "code": "ETH_USDT",
+    "quote_ccy": "USDT"
+  },
+  "23": {
+    "code": "XRP_USDT",
+    "quote_ccy": "USDT"
+  },
+  "24": {
+    "code": "DOGE_USDT",
+    "quote_ccy": "USDT"
+  },
+  "25": {
+    "code": "ADA_USDT",
+    "quote_ccy": "USDT"
+  },
+  "26": {
+    "code": "SOL_USDT",
+    "quote_ccy": "USDT"
+  },
+  "27": {
+    "code": "TRX_USDT",
+    "quote_ccy": "USDT"
+  },
+  "28": {
+    "code": "LTC_USDT",
+    "quote_ccy": "USDT"
+  },
+  "29": {
+    "code": "DOT_USDT",
+    "quote_ccy": "USDT"
+  },
+  "30": {
+    "code": "LINK_USDT",
+    "quote_ccy": "USDT"
+  },
+  "31": {
+    "code": "AVAX_USDT",
+    "quote_ccy": "USDT"
+  },
+  "32": {
+    "code": "MATIC_USDT",
+    "quote_ccy": "USDT"
+  },
+  "33": {
+    "code": "ATOM_USDT",
+    "quote_ccy": "USDT"
+  },
+  "34": {
+    "code": "FIL_USDT",
+    "quote_ccy": "USDT"
+  },
+  "35": {
+    "code": "NEAR_USDT",
+    "quote_ccy": "USDT"
+  },
+  "36": {
+    "code": "UNI_USDT",
+    "quote_ccy": "USDT"
+  }
+}

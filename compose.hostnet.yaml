@@ -1,0 +1,31 @@
+# Optional override for machines where Docker bridge networking does not work,
+# for example behind a full-tunnel corporate VPN that captures 172.16.0.0/12.
+#
+# Every container shares the host network stack. extra_hosts maps the service
+# names to 127.0.0.1, so addresses such as kafka:9092 stay identical to the
+# default setup and no DDL or config has to change.
+#
+# Use:  docker compose -f compose.yaml -f compose.hostnet.yaml up -d
+
+x-hostnet: &hostnet
+  network_mode: host
+  ports: !reset []
+  extra_hosts:
+    - "kafka:127.0.0.1"
+    - "clickhouse:127.0.0.1"
+
+services:
+  kafka:
+    <<: *hostnet
+  kafka-init:
+    <<: *hostnet
+  producer:
+    <<: *hostnet
+  kafka-ui:
+    <<: *hostnet
+  clickhouse:
+    <<: *hostnet
+  migrate:
+    <<: *hostnet
+  validate:
+    <<: *hostnet
