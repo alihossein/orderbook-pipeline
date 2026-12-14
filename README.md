@@ -209,10 +209,14 @@ pipeline. It sits behind a compose profile, so `docker compose up` does not star
 
 ## What was and was not tested
 
-- **Not verified end to end:** the default bridge-network setup. On my machine a VPN
-  blocks traffic between containers: Kafka and ClickHouse both start healthy, but even a
-  plain TCP connection from one container to another fails, so `kafka-init` times out.
-  Everything else was run with `compose.hostnet.yaml`, which changes only the networking.
+- **Verified:** the default bridge-network setup, from a fresh clone with no VPN:
+  `docker compose down -v && docker compose up -d`, everything up and migrated in
+  about 30 s, and validation passes 31/31. On that machine published ports answered
+  on the host's LAN address but not on `localhost` (a host-side loopback restriction:
+  Docker's own DNS lookups to 127.0.0.53 failed the same way), so the check ran with
+  `CH_URL=http://<host-ip>:8123 python3 scripts/validate.py`. With the VPN on, traffic
+  between containers fails and `kafka-init` times out; most development runs therefore
+  used `compose.hostnet.yaml`, which changes only the networking.
 - **Verified:** a clean start, checked with `docker compose down -v && docker compose up -d` (host
   networking): everything is up and migrated in about 25 s, and validation passes 31/31.
 - **Not verified:** `docker compose run --rm validate`. The `python:3.12-slim` image could not be pulled
